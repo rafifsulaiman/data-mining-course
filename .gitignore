@@ -1,0 +1,31 @@
+# Dataset folders (semua folder bernama dataset)
+dataset/
+**/dataset/
+
+# Variasi nama dataset
+*_dataset/
+dataset_*/
+**/*_dataset/
+**/dataset_*/
+
+# Training output YOLO
+runs/
+**/runs/
+
+# Model files
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.weights
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
